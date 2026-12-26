@@ -8,7 +8,5 @@ print([name for name, _ in root.children.iterate_sorted()])
 
 copy = root.clone()
 copy.children.remove("a.txt")
-
 print(root.children.count(), copy.children.count())
-
 print(root.children.get("b.txt") is copy.children.get("b.txt"))
